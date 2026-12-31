@@ -1,6 +1,6 @@
 module github.com/larksuite/cli
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/Microsoft/go-winio v0.6.2
@@ -20,10 +20,10 @@ require (
 	github.com/tidwall/gjson v1.18.0
 	github.com/zalando/go-keyring v0.2.8
 	golang.org/x/net v0.33.0
-	golang.org/x/sync v0.15.0
+	golang.org/x/sync v0.21.0
 	golang.org/x/sys v0.33.0
 	golang.org/x/term v0.27.0
-	golang.org/x/text v0.23.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
